@@ -15,15 +15,15 @@ a Flask REST API validated with Postman.
 
 ## Project Overview:
 This project demonstrates a complete data analysis workflow. loading raw Titanic data, handling missing 
-values, engineering 'family_size', exploring survival and exposing result a simple Flask web API.
+values, engineering family_size, exploring survival and exposing results through a simple Flask web API.
 
 ## Key highlights:
 -- **Data cleaning: Filled missing age values using median values and removed duplicates.
 -- **Feature Engineering: Added 'Family_size' column and check how family size affected survival. 
--- **API Development: Built aa Flask API to serve data summaries and passengers records.
--- **API Testing: Tested to all endpoint in Postman.
+-- **API Development: Built a Flask API to serve data summaries and passengers records.
+-- **API Testing: Tested all endpoints in Postman.
 
-requirement.txt:
+requirements.txt:
 -- **Data Analysis:** Python (pandas, Numpy)
 -- ** Visualization:** Matplotlib, Seaborn
 -- **Backend:** Flask
@@ -31,9 +31,9 @@ __ **API Testing:** Postman
 
 How It Works:
 1. **Data load:** Read 'titanic.csv' into a pandas DataFrame.
-2. **Cleaning:** Remove duplicates handle missing values.
+2. **Cleaning:** Remove duplicates and handle missing values.
 3. **API:** Serves the clean data in JSON format using Flask.
-4. **Testing:** Verify the API using postman test code.
+4. **Testing:** Verify the API using Postman test code.
 
 ## Project Structure:
 Titanic_analysis_project/
