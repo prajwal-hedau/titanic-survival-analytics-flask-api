@@ -69,7 +69,7 @@ The server will start locally : http://127.0.0.1:5000
 
 ## Postman Testing
 - Open the Postman and test the endpoints.
-- Varify the server return 200 OK status and valid data.
+- Varify the server return a 200 OK status and valid data.
 
 
 
