@@ -18,10 +18,10 @@ This project demonstrates a complete data analysis workflow. loading raw Titanic
 values, creating family_size, exploring survival and exposing results through a simple Flask web API.
 
 ## Key highlights:
--- **Data cleaning: Filled missing age values using median values and removed duplicates.
--- **Feature Engineering: Added 'Family_size' column and check how family size affected survival. 
--- **API Development: Built a Flask API to serve data summaries and passengers records.
--- **API Testing: Tested all endpoints in Postman.
+- **Data cleaning: Filled missing age values using median values and removed duplicates.
+- **Feature Engineering: Added 'Family_size' column and check how family size affected survival. 
+- **API Development: Built a Flask API to serve data summaries and passengers records.
+- **API Testing: Tested all endpoints in Postman.
 
 requirements.txt:
 -- **Data Analysis:** Python (pandas, Numpy)
