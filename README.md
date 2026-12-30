@@ -36,6 +36,7 @@ How It Works:
 4. **Testing:** Verify the API using Postman test code.
 
 ## Project Structure:
+```
 Titanic_analysis_project/
 |---app.py
 |---titanic.csv
@@ -45,7 +46,7 @@ Titanic_analysis_project/
 |---family_size_survival.png
 |---requirements.txt
 |---README.md
-
+```
 ## Getting started & Installation
 To run this project on your computer follow these simple steps
 1. Create or download the project folder.
