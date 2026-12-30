@@ -15,7 +15,7 @@ a Flask REST API validated with Postman.
 
 ## Project Overview:
 This project demonstrates a complete data analysis workflow. loading raw Titanic data, handling missing 
-values, engineering family_size, exploring survival and exposing results through a simple Flask web API.
+values, creating family_size, exploring survival and exposing results through a simple Flask web API.
 
 ## Key highlights:
 -- **Data cleaning: Filled missing age values using median values and removed duplicates.
