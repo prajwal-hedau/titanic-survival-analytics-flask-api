@@ -24,10 +24,10 @@ values, creating family_size, exploring survival and exposing results through a 
 - API Testing: Tested all endpoints in Postman.
 
 requirements.txt:
-- **Data Analysis:** Python (pandas, Numpy)
-- ** Visualization:** Matplotlib, Seaborn
-- **Backend:** Flask
-- **API Testing:** Postman
+- Data Analysis: Python (pandas, Numpy)
+- Visualization: Matplotlib, Seaborn
+- Backend: Flask
+- API Testing: Postman
 
 How It Works:
 1. **Data load:** Read 'titanic.csv' into a pandas DataFrame.
