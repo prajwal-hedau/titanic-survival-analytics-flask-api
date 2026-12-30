@@ -68,8 +68,8 @@ The server will start locally : http://127.0.0.1:5000
 | `GET /api/passengers` | Filters passenger records |
 
 ## Postman Testing
-- Open the postman and test the endpoints.
-- Varify the server return '200 OK' status and valid data.
+- Open the Postman and test the endpoints.
+- Varify the server return 200 OK status and valid data.
 
 
 
