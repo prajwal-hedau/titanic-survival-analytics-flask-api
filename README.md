@@ -51,8 +51,10 @@ Titanic_analysis_project/
 To run this project on your computer follow these simple steps
 1. Create or download the project folder.
 2. Install the required libraries.
+   ```bash
    pip install -r requirements.txt
    python app.py
+   ```
 
 The server will start locally : http://127.0.0.1:5000
 
