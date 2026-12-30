@@ -44,7 +44,7 @@ Titanic_analysis_project/
 |---correlation_heatmap.png
 |---family_size_survival.png
 |---requirements.txt
-|___README.md
+|---README.md
 
 ## Getting started & Installation
 To run this project on your computer follow these simple steps
@@ -53,7 +53,7 @@ To run this project on your computer follow these simple steps
    pip install -r requirements.txt
    python app.py
 
-The server will start locally : 'http://127.0.0.1:5000'
+The server will start locally : http://127.0.0.1:5000
 
 ## API Endpoints
 
@@ -65,8 +65,8 @@ The server will start locally : 'http://127.0.0.1:5000'
 | `GET /api/passengers` | Filters passenger records |
 
 ## Postman Testing
--- Open the postman and test the endpoints.
--- Varify the server return '200 OK' status and valid data.
+- Open the postman and test the endpoints.
+- Varify the server return '200 OK' status and valid data.
 
 
 
