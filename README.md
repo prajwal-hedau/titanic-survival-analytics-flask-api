@@ -1,17 +1,17 @@
 # Titanic Survival Analysis & web API Project
  
 An end-to-end data analytics and backend project that clean titanic dataset,
-engineering feature generates visualizations, and server summary data through
+engineers feature, generates visualizations, and serve summary data through
 a Flask REST API validated with Postman.
 
 ## Table  of Contents:
-1. [Project Overview]
-2. [Tech Stack]
-3. [How It Works]
-4. [Project Structure]
-5. [Getting and started & Installation]
-6. [API Endpoints]
-7. [Postman Testing]
+1. Project Overview
+2. Tech Stack
+3. How It Works
+4. Project Structure
+5. Getting and started & Installation
+6. API Endpoints
+7. Postman Testing
 
 ## Project Overview:
 This project demonstrates a complete data analysis workflow. loading raw Titanic data, handling missing 
@@ -19,17 +19,17 @@ values, creating family_size, exploring survival and exposing results through a 
 
 ## Key highlights:
 - Data cleaning: Filled missing age values using median values and removed duplicates.
-- Feature Engineering: Added 'Family_size' column and check how family size affected survival. 
+- Feature Engineering: Added 'Family_size' column and checked how family size affected survival. 
 - API Development: Built a Flask API to serve data summaries and passengers records.
 - API Testing: Tested all endpoints in Postman.
 
-requirements.txt:
-- Data Analysis: Python (pandas, Numpy)
+## requirements.txt:
+- Data Analysis: Python (pandas, NumPy)
 - Visualization: Matplotlib, Seaborn
 - Backend: Flask
 - API Testing: Postman
 
-How It Works:
+## How It Works:
 1. **Data load:** Read 'titanic.csv' into a pandas DataFrame.
 2. **Cleaning:** Remove duplicates and handle missing values.
 3. **API:** Serves the clean data in JSON format using Flask.
